@@ -1,4 +1,10 @@
 CLAUDE.md
 venv
+coolenv/
 .idea
 __pycache__
+*.pyc
+.env
+.env.local
+.env.*.local
+*.log
